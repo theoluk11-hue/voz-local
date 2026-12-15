@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#174a78">
+  <meta name="description" content="Sobre o Voz Local: história, missão, linha editorial, equipe do Grupo J e contato.">
+  <title>Sobre — Voz Local</title>
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/fomantic-ui@2.9.4/dist/semantic.min.css">
+  <link rel="stylesheet" href="css/custom.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="wrap header-bar">
+      <a class="brand" href="index.html">
+        <img src="img/favicon.svg" alt="" width="36" height="36">
+        <span class="brand-text">Voz Local<small>Portal de notícias</small></span>
+      </a>
+      <div class="header-controls">
+        <span class="header-weather" aria-label="Temperatura em Piripiri: 32 graus Celsius"><i class="sun icon" aria-hidden="true"></i><span>32°C</span></span>
+        <button type="button" class="ui inverted icon button" id="themeToggle" aria-label="Mudar para modo escuro" aria-pressed="false" title="Mudar para modo escuro"><i class="moon icon"></i></button>
+        <button type="button" class="ui inverted icon button menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="mainNav"><i class="bars icon"></i></button>
+      </div>
+      <nav id="mainNav" class="main-nav" aria-label="Navegação principal">
+        <div class="main-nav-inner">
+          <div class="ui inverted secondary menu">
+            <a class="item" href="index.html">Início</a>
+            <a class="item" href="index.html?cat=Cidade">Cidade</a>
+            <a class="item" href="index.html?cat=Cultura">Cultura</a>
+            <a class="item" href="index.html?cat=Esporte">Esporte</a>
+            <a class="item" href="index.html?cat=Educa%C3%A7%C3%A3o">Educação</a>
+            <a class="active item" href="about.html">Sobre</a>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo" class="wrap layout">
+    <div class="content">
+      <h1 class="headline page-title">Sobre o portal</h1>
+
+      <section class="about-block" aria-labelledby="titHistoria">
+        <figure class="cover">
+          <div class="cover-img ph"><i class="image outline huge icon"></i></div>
+          <figcaption>Espaço para a foto da equipe ou da cidade (img/equipe.jpg).</figcaption>
+        </figure>
+        <h2 id="titHistoria" class="headline section-title">História</h2>
+        <p>O Voz Local nasceu como projeto da disciplina de Desenvolvimento Web Front-End, desenvolvido pelo Grupo J com Fomantic UI 2.9.4. A ideia é oferecer à cidade um portal simples, rápido e acessível, que funcione bem no celular. Inclua aqui a história da cidade atendida pelo portal.</p>
+        <h2 class="headline section-title">Missão</h2>
+        <p>Aproximar os moradores da informação local, valorizando a cidade, sua cultura, seu esporte e sua educação.</p>
+        <h2 class="headline section-title">Linha editorial</h2>
+        <p>Informação com responsabilidade: cada notícia indica a fonte original, o conteúdo é separado em editorias (Cidade, Cultura, Esporte e Educação) e os comentários seguem o respeito entre leitores.</p>
+      </section>
+
+      <section class="ui segment ident" aria-labelledby="titIdent">
+        <h2 id="titIdent" class="ui header">Identificação do projeto</h2>
+        <div class="ui labels">
+          <span class="ui large label">Grupo J</span>
+          <span class="ui large label">Fomantic UI 2.9.4</span>
+          <span class="ui large label">Hospedagem: Render</span>
+        </div>
+      </section>
+
+      <section aria-labelledby="titEquipe">
+        <h2 id="titEquipe" class="headline section-title">Equipe de desenvolvimento</h2>
+        <!-- TROCAR: nomes, biografias, links de GitHub e e-mails reais dos integrantes -->
+        <div class="ui stackable three column grid team">
+          <div class="column">
+            <article class="ui fluid card team-card">
+              <div class="avatar-ph" aria-hidden="true"><i class="user circle huge icon"></i></div>
+              <div class="content">
+                <h3 class="header">Integrante 1</h3>
+                <div class="meta">Desenvolvedor front-end</div>
+                <p class="description">Biografia curta do integrante.</p>
+                <div class="ui labels"><span class="ui mini label">HTML5</span><span class="ui mini label">CSS3</span><span class="ui mini label">JavaScript</span><span class="ui mini label">Fomantic UI</span></div>
+              </div>
+              <div class="extra content">
+                <a class="ui mini basic button" href="https://github.com/" target="_blank" rel="noopener noreferrer"><i class="github icon"></i>GitHub</a>
+                <a class="ui mini basic button" href="mailto:email@exemplo.com"><i class="envelope icon"></i>E-mail</a>
+              </div>
+            </article>
+          </div>
+          <div class="column">
+            <article class="ui fluid card team-card">
+              <div class="avatar-ph" aria-hidden="true"><i class="user circle huge icon"></i></div>
+              <div class="content">
+                <h3 class="header">Integrante 2</h3>
+                <div class="meta">Desenvolvedor front-end</div>
+                <p class="description">Biografia curta do integrante.</p>
+                <div class="ui labels"><span class="ui mini label">HTML5</span><span class="ui mini label">CSS3</span><span class="ui mini label">JavaScript</span><span class="ui mini label">Fomantic UI</span></div>
+              </div>
+              <div class="extra content">
+                <a class="ui mini basic button" href="https://github.com/" target="_blank" rel="noopener noreferrer"><i class="github icon"></i>GitHub</a>
+                <a class="ui mini basic button" href="mailto:email@exemplo.com"><i class="envelope icon"></i>E-mail</a>
+              </div>
+            </article>
+          </div>
+          <div class="column">
+            <article class="ui fluid card team-card">
+              <div class="avatar-ph" aria-hidden="true"><i class="user circle huge icon"></i></div>
+              <div class="content">
+                <h3 class="header">Integrante 3</h3>
+                <div class="meta">Desenvolvedor front-end</div>
+                <p class="description">Biografia curta do integrante.</p>
+                <div class="ui labels"><span class="ui mini label">HTML5</span><span class="ui mini label">CSS3</span><span class="ui mini label">JavaScript</span><span class="ui mini label">Fomantic UI</span></div>
+              </div>
+              <div class="extra content">
+                <a class="ui mini basic button" href="https://github.com/" target="_blank" rel="noopener noreferrer"><i class="github icon"></i>GitHub</a>
+                <a class="ui mini basic button" href="mailto:email@exemplo.com"><i class="envelope icon"></i>E-mail</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contato" class="ui segment" aria-labelledby="titContato">
+        <h2 id="titContato" class="ui header">Contato e envio de pautas</h2>
+        <form id="contactForm" class="ui form" action="https://formspree.io/f/xrpkknwa" method="POST" novalidate>
+          <div class="field">
+            <label for="ctName">Nome *</label>
+            <input type="text" id="ctName" name="name" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="ctEmail">E-mail *</label>
+            <input type="email" id="ctEmail" name="email" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="ctSubject">Assunto *</label>
+            <select id="ctSubject" name="subject" required>
+              <option value="">Selecione</option>
+              <option>Envie sua pauta</option>
+              <option>Contato geral</option>
+              <option>Anunciar no portal</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="ctMessage">Mensagem *</label>
+            <textarea id="ctMessage" name="message" rows="5" required></textarea>
+          </div>
+          <button type="submit" class="ui primary button accent-btn">Enviar mensagem</button>
+        </form>
+      </section>
+    </div>
+
+    <aside id="sidebar" class="sidebar" aria-label="Barra lateral">
+      <div class="sidebar-head">
+        <h2 class="ui header">Painel</h2>
+        <button type="button" class="ui icon button sidebar-close" id="sidebarClose" aria-label="Fechar painel"><i class="close icon"></i></button>
+      </div>
+      <section class="ui segment side-block" aria-label="Publicidade">
+        <span class="ui mini label">Publicidade</span>
+        <div class="ad-slot"><p>Espaço para banner do comércio local</p></div>
+      </section>
+      <section class="ui segment side-block" aria-labelledby="titFaq">
+        <h3 id="titFaq" class="ui header">Perguntas frequentes</h3>
+        <div class="ui styled fluid accordion">
+          <button type="button" class="title" aria-expanded="false"><i class="dropdown icon"></i>Como enviar uma pauta?</button>
+          <div class="content"><p>Use o formulário “Contato e envio de pautas” desta página, escolha o assunto “Envie sua pauta” e descreva o fato com links ou fontes, se houver.</p></div>
+          <button type="button" class="title" aria-expanded="false"><i class="dropdown icon"></i>Como anunciar no portal?</button>
+          <div class="content"><p>Envie uma mensagem pelo formulário com o assunto “Anunciar no portal” e descreva o espaço desejado.</p></div>
+          <button type="button" class="title" aria-expanded="false"><i class="dropdown icon"></i>Como publicar uma notícia?</button>
+          <div class="content"><p>Na página inicial, abra o painel lateral e preencha título, categoria, resumo e, se quiser, imagem e link da fonte original.</p></div>
+          <button type="button" class="title" aria-expanded="false"><i class="dropdown icon"></i>Como falar com a redação?</button>
+          <div class="content"><p>Pelo mesmo formulário, com o assunto “Contato geral”.</p></div>
+        </div>
+      </section>
+    </aside>
+  </main>
+
+  <button type="button" id="sidebarToggle" class="ui labeled icon button sidebar-toggle" aria-controls="sidebar" aria-expanded="false">
+    <i class="columns icon"></i>FAQ
+  </button>
+  <div id="overlay" class="overlay"></div>
+  <div id="toasts" class="toasts" aria-live="polite"></div>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="ui stackable three column grid">
+        <div class="column">
+          <h3 class="headline">Voz Local</h3>
+          <p>Portal de notícias local. Informação da cidade, perto de quem vive nela.</p>
+        </div>
+        <div class="column">
+          <h3 class="headline">Links rápidos</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Início</a></li>
+            <li><a href="about.html">Sobre o portal</a></li>
+            <li><a href="about.html#contato">Envie sua pauta</a></li>
+          </ul>
+        </div>
+        <div class="column">
+          <h3 class="headline">Institucional</h3>
+          <p>Grupo J · Fomantic UI 2.9.4<br>Disciplina de Desenvolvimento Web Front-End</p>
+        </div>
+      </div>
+      <p class="copy">© 2026 Voz Local. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
