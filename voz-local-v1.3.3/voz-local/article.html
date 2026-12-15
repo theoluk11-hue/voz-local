@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#174a78">
+  <meta name="description" content="Leitura da notícia — Voz Local.">
+  <title>Notícia — Voz Local</title>
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/fomantic-ui@2.9.4/dist/semantic.min.css">
+  <link rel="stylesheet" href="css/custom.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="wrap header-bar">
+      <a class="brand" href="index.html">
+        <img src="img/favicon.svg" alt="" width="36" height="36">
+        <span class="brand-text">Voz Local<small>Portal de notícias</small></span>
+      </a>
+      <div class="header-controls">
+        <span class="header-weather" aria-label="Temperatura em Piripiri: 32 graus Celsius"><i class="sun icon" aria-hidden="true"></i><span>32°C</span></span>
+        <button type="button" class="ui inverted icon button" id="themeToggle" aria-label="Mudar para modo escuro" aria-pressed="false" title="Mudar para modo escuro"><i class="moon icon"></i></button>
+        <button type="button" class="ui inverted icon button menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="mainNav"><i class="bars icon"></i></button>
+      </div>
+      <nav id="mainNav" class="main-nav" aria-label="Navegação principal">
+        <div class="main-nav-inner">
+          <div class="ui inverted secondary menu">
+            <a class="item" href="index.html">Início</a>
+            <a class="item" href="index.html?cat=Cidade">Cidade</a>
+            <a class="item" href="index.html?cat=Cultura">Cultura</a>
+            <a class="item" href="index.html?cat=Esporte">Esporte</a>
+            <a class="item" href="index.html?cat=Educa%C3%A7%C3%A3o">Educação</a>
+            <a class="item" href="about.html">Sobre</a>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo" class="wrap layout">
+    <div class="content">
+      <p id="articleEmpty" class="ui icon message" role="status">
+        <i class="newspaper outline icon"></i>
+        <span class="content">Nenhuma notícia selecionada. <a href="index.html">Volte à página inicial</a> e abra uma notícia.</span>
+      </p>
+
+      <article id="articleRoot" class="article" hidden>
+        <header class="article-head">
+          <span id="artCategory" class="ui red label"></span>
+          <h1 id="artTitle" class="headline"></h1>
+          <p id="artSubtitle" class="subtitle" hidden></p>
+          <p class="meta"><i class="calendar alternate outline icon"></i><time id="artDate"></time><span id="artOrigin" hidden></span></p>
+        </header>
+        <figure class="cover">
+          <img id="artImg" class="cover-img" alt="" hidden>
+          <div id="artPh" class="cover-img ph"><i class="image outline huge icon"></i></div>
+        </figure>
+        <div id="artBody" class="article-body"></div>
+        <a id="artSource" class="ui basic button" href="#" target="_blank" rel="noopener noreferrer" hidden>Ler na fonte original <i class="external alternate icon"></i></a>
+      </article>
+
+      <section class="comments-section" aria-labelledby="titComentarios">
+        <h2 id="titComentarios" class="headline section-title">Comentários <span id="commentCount" class="ui circular label">0</span></h2>
+        <form id="commentForm" class="ui form" novalidate>
+          <div class="field">
+            <label for="cName">Nome *</label>
+            <input type="text" id="cName" autocomplete="name">
+          </div>
+          <div class="field">
+            <label for="cText">Comentário *</label>
+            <textarea id="cText" rows="3"></textarea>
+          </div>
+          <div class="btn-row">
+            <button type="submit" class="ui primary button accent-btn">Publicar comentário</button>
+            <button type="button" id="removeLastComment" class="ui basic button remove-btn">Remover último</button>
+          </div>
+        </form>
+        <p id="noComments" class="muted">Seja o primeiro a comentar.</p>
+        <div id="commentList" class="comment-list"></div>
+      </section>
+    </div>
+
+    <aside id="sidebar" class="sidebar" aria-label="Barra lateral">
+      <div class="sidebar-head">
+        <h2 class="ui header">Painel</h2>
+        <button type="button" class="ui icon button sidebar-close" id="sidebarClose" aria-label="Fechar painel"><i class="close icon"></i></button>
+      </div>
+      <section class="ui segment side-block" aria-labelledby="titRel">
+        <h3 id="titRel" class="ui header">Notícias relacionadas</h3>
+        <p id="relatedEmpty" class="muted">Sem notícias relacionadas por enquanto.</p>
+        <div id="relatedList" class="related"></div>
+      </section>
+      <section class="ui segment side-block" aria-label="Publicidade">
+        <span class="ui mini label">Publicidade</span>
+        <div class="ad-slot"><p>Espaço para banner do comércio local</p></div>
+      </section>
+      <section class="ui segment side-block" aria-label="Publicidade">
+        <span class="ui mini label">Publicidade</span>
+        <div class="ad-slot"><p>Espaço para banner do comércio local</p></div>
+      </section>
+    </aside>
+  </main>
+
+  <button type="button" id="sidebarToggle" class="ui labeled icon button sidebar-toggle" aria-controls="sidebar" aria-expanded="false">
+    <i class="columns icon"></i>Relacionadas
+  </button>
+  <div id="overlay" class="overlay"></div>
+  <div id="toasts" class="toasts" aria-live="polite"></div>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="ui stackable three column grid">
+        <div class="column">
+          <h3 class="headline">Voz Local</h3>
+          <p>Portal de notícias local. Informação da cidade, perto de quem vive nela.</p>
+        </div>
+        <div class="column">
+          <h3 class="headline">Links rápidos</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Início</a></li>
+            <li><a href="about.html">Sobre o portal</a></li>
+            <li><a href="about.html#contato">Envie sua pauta</a></li>
+          </ul>
+        </div>
+        <div class="column">
+          <h3 class="headline">Institucional</h3>
+          <p>Grupo J · Fomantic UI 2.9.4<br>Disciplina de Desenvolvimento Web Front-End</p>
+        </div>
+      </div>
+      <p class="copy">© 2026 Voz Local. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

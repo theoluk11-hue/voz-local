@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: portal-noticias-grupo-j
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start

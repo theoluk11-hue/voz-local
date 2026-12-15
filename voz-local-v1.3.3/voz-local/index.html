@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#174a78">
+  <meta name="description" content="Voz Local — portal de notícias da cidade: editorias, destaques e publicação de notícias.">
+  <title>Voz Local — Portal de Notícias</title>
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/fomantic-ui@2.9.4/dist/semantic.min.css">
+  <link rel="stylesheet" href="css/custom.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="wrap header-bar">
+      <a class="brand" href="index.html">
+        <img src="img/favicon.svg" alt="" width="36" height="36">
+        <span class="brand-text">Voz Local<small>Portal de notícias</small></span>
+      </a>
+      <div class="header-controls">
+        <span class="header-weather" aria-label="Temperatura em Piripiri: 32 graus Celsius"><i class="sun icon" aria-hidden="true"></i><span>32°C</span></span>
+        <button type="button" class="ui inverted icon button" id="themeToggle" aria-label="Mudar para modo escuro" aria-pressed="false" title="Mudar para modo escuro"><i class="moon icon"></i></button>
+        <button type="button" class="ui inverted icon button menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="mainNav"><i class="bars icon"></i></button>
+      </div>
+      <nav id="mainNav" class="main-nav" aria-label="Navegação principal">
+        <div class="main-nav-inner">
+          <div class="ui inverted secondary menu">
+            <a class="active item" href="index.html" data-home>Início</a>
+            <a class="item" href="#noticias" data-filter="Cidade">Cidade</a>
+            <a class="item" href="#noticias" data-filter="Cultura">Cultura</a>
+            <a class="item" href="#noticias" data-filter="Esporte">Esporte</a>
+            <a class="item" href="#noticias" data-filter="Educação">Educação</a>
+            <a class="item" href="about.html">Sobre</a>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo" class="wrap layout">
+    <div class="content">
+      <section id="hero" class="hero" aria-label="Destaques" aria-roledescription="carrossel">
+        <div class="hero-media">
+          <img id="heroImg" src="img/francisco-limma.jpg" alt="Livro sobre a trajetória do deputado Francisco Limma vai ser lançado">
+          <div id="heroPh" class="hero-ph" hidden><i class="newspaper outline huge icon"></i></div>
+        </div>
+        <div class="hero-text">
+          <span id="heroCat" class="ui red label">Cultura</span>
+          <h2 id="heroTitle" class="headline hero-title">Livro sobre a trajetória do deputado Francisco Limma vai ser lançado</h2>
+          <p id="heroSummary" class="hero-summary">Nesta segunda-feira (14), reunindo relatos sobre a história pessoal, a militância social e a atuação pública do deputado estadual.</p>
+          <a id="heroLink" class="ui small inverted button" href="article.html?id=noticia-francisco-limma">Ler destaque</a>
+        </div>
+        <div id="heroDots" class="dots" role="group" aria-label="Escolher destaque"></div>
+        <div class="hero-progress" aria-hidden="true"><span id="heroProgressBar"></span></div>
+      </section>
+
+      <section class="news-section" aria-labelledby="titNoticias">
+        <h2 id="titNoticias" class="headline section-title">Últimas notícias</h2>
+        <div class="filters" role="group" aria-label="Filtrar por editoria">
+          <button type="button" class="ui basic button active" data-filter="Todas" aria-pressed="true">Todas</button>
+          <button type="button" class="ui basic button" data-filter="Cidade" aria-pressed="false">Cidade</button>
+          <button type="button" class="ui basic button" data-filter="Cultura" aria-pressed="false">Cultura</button>
+          <button type="button" class="ui basic button" data-filter="Esporte" aria-pressed="false">Esporte</button>
+          <button type="button" class="ui basic button" data-filter="Educação" aria-pressed="false">Educação</button>
+        </div>
+        <p id="emptyState" class="ui icon message" role="status" hidden>
+          <i class="newspaper outline icon"></i>
+          <span class="content">Nenhuma notícia publicada ainda. Use o painel lateral para publicar a primeira.</span>
+        </p>
+        <div id="noticias" class="news-grid" aria-live="polite">
+          <article class="ui card news-card" data-id="noticia-francisco-limma" data-category="Cultura">
+            <a class="card-media" href="article.html?id=noticia-francisco-limma" aria-label="Abrir notícia: Livro sobre a trajetória do deputado Francisco Limma vai ser lançado">
+              <img class="card-img" src="img/francisco-limma.jpg" alt="Livro sobre a trajetória do deputado Francisco Limma vai ser lançado" loading="lazy">
+            </a>
+            <div class="content">
+              <div class="card-meta">
+                <span class="ui tiny label cat-label">Cultura</span>
+                <time datetime="2026-12-11T10:56:00">11 de dezembro de 2026</time>
+                <span class="card-source">Piripiri Repórter</span>
+              </div>
+              <h3 class="header headline"><a href="article.html?id=noticia-francisco-limma">Livro sobre a trajetória do deputado Francisco Limma vai ser lançado</a></h3>
+              <p class="description">Nesta segunda-feira (14), reunindo relatos sobre a história pessoal, a militância social e a atuação pública do deputado estadual.</p>
+            </div>
+            <div class="extra content">
+              <a class="ui mini basic button" href="article.html?id=noticia-francisco-limma">Ler notícia</a>
+            </div>
+          </article>
+
+          <article class="ui card news-card" data-id="noticia-senac-jovem-aprendiz" data-category="Educação">
+            <a class="card-media" href="article.html?id=noticia-senac-jovem-aprendiz" aria-label="Abrir notícia: Senac de Piripiri reúne empresários e explica sobre o Programa Jovem Aprendiz">
+              <img class="card-img" src="img/senac-jovem-aprendiz.jpg" alt="Senac de Piripiri reúne empresários e explica sobre o Programa Jovem Aprendiz" loading="lazy">
+            </a>
+            <div class="content">
+              <div class="card-meta">
+                <span class="ui tiny label cat-label">Educação</span>
+                <time datetime="2026-12-10T08:58:00">10 de dezembro de 2026</time>
+                <span class="card-source">Piripiri Repórter</span>
+              </div>
+              <h3 class="header headline"><a href="article.html?id=noticia-senac-jovem-aprendiz">Senac de Piripiri reúne empresários e explica sobre o Programa Jovem Aprendiz</a></h3>
+              <p class="description">Será dia 14, segunda-feira! Encontro com empresários aborda legislação, obrigações, critérios de contratação e vantagens do programa.</p>
+            </div>
+            <div class="extra content">
+              <a class="ui mini basic button" href="article.html?id=noticia-senac-jovem-aprendiz">Ler notícia</a>
+            </div>
+          </article>
+
+          <article class="ui card news-card" data-id="noticia-chico-fogoio" data-category="Cidade">
+            <a class="card-media" href="article.html?id=noticia-chico-fogoio" aria-label="Abrir notícia: Morre em Piripiri Chico Fogoió, aos 91 anos">
+              <img class="card-img" src="img/chico-fogoio.jpg" alt="Morre em Piripiri Chico Fogoió, aos 91 anos" loading="lazy">
+            </a>
+            <div class="content">
+              <div class="card-meta">
+                <span class="ui tiny label cat-label">Cidade</span>
+                <time datetime="2026-12-08T20:13:00">08 de dezembro de 2026</time>
+                <span class="card-source">Piripiri Repórter</span>
+              </div>
+              <h3 class="header headline"><a href="article.html?id=noticia-chico-fogoio">Morre em Piripiri Chico Fogoió, aos 91 anos</a></h3>
+              <p class="description">Comerciante, vaqueiro e criador, ele tinha raízes em Cocal da Estação e chegou a Piripiri, onde construiu sua história.</p>
+            </div>
+            <div class="extra content">
+              <a class="ui mini basic button" href="article.html?id=noticia-chico-fogoio">Ler notícia</a>
+            </div>
+          </article>
+
+          <article class="ui card news-card" data-id="noticia-bicicleta-gts" data-category="Cidade">
+            <a class="card-media" href="article.html?id=noticia-bicicleta-gts" aria-label="Abrir notícia: Bicicleta é encontrada e polícia procura o dono">
+              <img class="card-img" src="img/bicicleta-gts.jpg" alt="Bicicleta é encontrada e polícia procura o dono" loading="lazy">
+            </a>
+            <div class="content">
+              <div class="card-meta">
+                <span class="ui tiny label cat-label">Cidade</span>
+                <time datetime="2026-12-04T13:40:00">04 de dezembro de 2026</time>
+                <span class="card-source">Piripiri Repórter</span>
+              </div>
+              <h3 class="header headline"><a href="article.html?id=noticia-bicicleta-gts">Bicicleta é encontrada e polícia procura o dono</a></h3>
+              <p class="description">Bicicleta estava na rodovia que dá acesso ao Caldeirão, perto do engancho.</p>
+            </div>
+            <div class="extra content">
+              <a class="ui mini basic button" href="article.html?id=noticia-bicicleta-gts">Ler notícia</a>
+            </div>
+          </article>
+
+          <article class="ui card news-card" data-id="noticia-aguas-do-piaui" data-category="Cidade">
+            <a class="card-media" href="article.html?id=noticia-aguas-do-piaui" aria-label="Abrir notícia: Novo comunicado da Águas do Piauí">
+              <img class="card-img" src="img/aguas-do-piaui.jpg" alt="Novo comunicado da Águas do Piauí" loading="lazy">
+            </a>
+            <div class="content">
+              <div class="card-meta">
+                <span class="ui tiny label cat-label">Cidade</span>
+                <time datetime="2026-09-23T16:36:00">23 de setembro de 2026</time>
+                <span class="card-source">Piripiri Repórter</span>
+              </div>
+              <h3 class="header headline"><a href="article.html?id=noticia-aguas-do-piaui">Novo comunicado da Águas do Piauí</a></h3>
+              <p class="description">Manutenção no sistema de abastecimento de água de Piripiri interrompe fornecimento em bairros de Piripiri.</p>
+            </div>
+            <div class="extra content">
+              <a class="ui mini basic button" href="article.html?id=noticia-aguas-do-piaui">Ler notícia</a>
+            </div>
+          </article>
+        </div>
+      </section>
+    </div>
+
+    <aside id="sidebar" class="sidebar" aria-label="Barra lateral">
+      <div class="sidebar-head">
+        <h2 class="ui header">Painel</h2>
+        <button type="button" class="ui icon button sidebar-close" id="sidebarClose" aria-label="Fechar painel"><i class="close icon"></i></button>
+      </div>
+
+      <section class="ui segment side-block" aria-label="Publicidade">
+        <span class="ui mini label">Publicidade</span>
+        <div class="ad-slot"><p>Espaço para banner do comércio local</p></div>
+      </section>
+
+      <section class="ui segment side-block" aria-labelledby="titTempo">
+        <h3 id="titTempo" class="ui header">Previsão do tempo</h3>
+        <div class="weather">
+          <i class="sun big icon" aria-hidden="true"></i>
+          <div><span class="temp">32°C</span><br><small>Piripiri, PI · Mín. 23°C · Máx. 35°C</small></div>
+        </div>
+      </section>
+
+      <section class="ui segment side-block" aria-labelledby="titPublicar">
+        <h3 id="titPublicar" class="ui header">Publicar notícia</h3>
+        <form id="newsForm" class="ui form" novalidate>
+          <div class="field">
+            <label for="nLink">Link da notícia original</label>
+            <div class="ui action input">
+              <input type="url" id="nLink" name="link" placeholder="https://..." autocomplete="off">
+              <button type="button" id="fetchNews" class="ui button fetch-btn">Buscar notícia</button>
+            </div>
+            <small class="help">Cole o link e clique em Buscar para preencher os campos. Você pode editar tudo antes de publicar.</small>
+          </div>
+          <div id="fetchStatus" class="ui icon message" role="status" hidden></div>
+          <div class="field">
+            <label for="nTitle">Título *</label>
+            <input type="text" id="nTitle" name="title" autocomplete="off">
+          </div>
+          <div class="field">
+            <label for="nCategory">Categoria *</label>
+            <select id="nCategory" name="category">
+              <option value="">Selecione</option>
+              <option>Cidade</option>
+              <option>Cultura</option>
+              <option>Esporte</option>
+              <option>Educação</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="nSummary">Resumo *</label>
+            <textarea id="nSummary" name="summary" rows="3"></textarea>
+          </div>
+          <div class="field">
+            <label for="nBody">Texto completo da notícia *</label>
+            <textarea id="nBody" name="body" rows="8" placeholder="Escreva o conteúdo completo da notícia. Separe os parágrafos com uma linha em branco."></textarea>
+            <small class="help">O texto completo será exibido na página da notícia. A importação por URL não substitui esta etapa.</small>
+          </div>
+          <div class="field">
+            <label for="nImage">URL da imagem</label>
+            <input type="url" id="nImage" name="image" placeholder="https://..." autocomplete="off">
+            <figure id="imgPreview" class="img-preview" hidden>
+              <img id="imgPreviewImg" alt="Prévia da imagem da notícia">
+              <figcaption id="imgPreviewNote"></figcaption>
+            </figure>
+          </div>
+          <div class="field">
+            <label for="nSource">Fonte (nome do site)</label>
+            <input type="text" id="nSource" name="source" autocomplete="off">
+          </div>
+          <button type="submit" class="ui fluid primary button accent-btn">Publicar notícia</button>
+          <button type="button" id="removeLastNews" class="ui fluid basic button remove-btn">Remover última notícia</button>
+        </form>
+      </section>
+
+      <section class="ui segment side-block" aria-label="Publicidade">
+        <span class="ui mini label">Publicidade</span>
+        <div class="ad-slot"><p>Espaço para banner do comércio local</p></div>
+      </section>
+    </aside>
+  </main>
+
+  <button type="button" id="sidebarToggle" class="ui labeled icon button sidebar-toggle" aria-controls="sidebar" aria-expanded="false">
+    <i class="columns icon"></i>Painel
+  </button>
+  <div id="overlay" class="overlay"></div>
+  <div id="toasts" class="toasts" aria-live="polite"></div>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="ui stackable three column grid">
+        <div class="column">
+          <h3 class="headline">Voz Local</h3>
+          <p>Portal de notícias local. Informação da cidade, perto de quem vive nela.</p>
+        </div>
+        <div class="column">
+          <h3 class="headline">Links rápidos</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Início</a></li>
+            <li><a href="about.html">Sobre o portal</a></li>
+            <li><a href="about.html#contato">Envie sua pauta</a></li>
+          </ul>
+        </div>
+        <div class="column">
+          <h3 class="headline">Institucional</h3>
+          <p>Grupo J · Fomantic UI 2.9.4<br>Disciplina de Desenvolvimento Web Front-End</p>
+        </div>
+      </div>
+      <p class="copy">© 2026 Voz Local. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script id="initialNews" type="application/json">
+[
+  {
+    "id": "noticia-aguas-do-piaui",
+    "title": "Novo comunicado da Águas do Piauí",
+    "category": "Cidade",
+    "summary": "Manutenção no sistema de abastecimento de água de Piripiri interrompe fornecimento em bairros de Piripiri.",
+    "body": "A concessionária Águas do Piauí realiza, nesta quarta-feira (23), uma manutenção no sistema de abastecimento de água de Piripiri. Em razão do serviço, o fornecimento pode ser temporariamente interrompido em bairros da cidade.\n\nSegundo a empresa, a suspensão pode afetar moradores do Centro, Fontes dos Matos, Garibaldi, Germano, Prado, Paciência, Morro da Saudade, Vila Alegre e Santa Maria.\n\nOs trabalhos tiveram início às 10h40, com previsão de conclusão às 19h. A normalização do abastecimento ocorrerá de forma gradativa, com previsão de retorno até as 21h.",
+    "image": "img/aguas-do-piaui.jpg",
+    "link": "",
+    "source": "Piripiri Repórter",
+    "date": "2026-09-23T16:36:00"
+  },
+  {
+    "id": "noticia-bicicleta-gts",
+    "title": "Bicicleta é encontrada e polícia procura o dono",
+    "category": "Cidade",
+    "summary": "Bicicleta estava na rodovia que dá acesso ao Caldeirão, perto do engancho.",
+    "body": "Uma bicicleta da marca GTS, nas cores preta e verde, foi encontrada na estrada do Caldeirão, nas proximidades do balão do Engancho, próximo à rotatória, em Piripiri.\n\nO veículo foi encaminhado à Delegacia de Polícia Civil, onde permanece à disposição do proprietário. A Polícia Civil está tentando identificar o dono para realizar a devolução.\n\nQuem reconhecer a bicicleta ou souber informar quem é o proprietário pode procurar a Delegacia de Polícia Civil de Piripiri.",
+    "image": "img/bicicleta-gts.jpg",
+    "link": "",
+    "source": "Piripiri Repórter",
+    "date": "2026-12-04T13:40:00"
+  },
+  {
+    "id": "noticia-chico-fogoio",
+    "title": "Morre em Piripiri Chico Fogoió, aos 91 anos",
+    "category": "Cidade",
+    "summary": "Comerciante, vaqueiro e criador, ele tinha raízes em Cocal da Estação e chegou a Piripiri, onde construiu sua história.",
+    "body": "Morreu nesta terça-feira (8), aos 91 anos, Francisco das Chagas Silva, conhecido popularmente como Chico Fogoió. Comerciante, vaqueiro e criador, ele tinha raízes em Cocal da Estação e chegou a Piripiri, onde construiu sua história e deixou sua contribuição para o comércio local e o Mercado Municipal, tendo atuado como chefe do espaço durante a gestão do ex-prefeito Odival Andrade.\n\nNascido em 4 de outubro de 1935, Chico Fogoió faleceu neste dia 8 de dezembro de 2026. O velório acontece na Capela Mortuária Campo das Palmas, em Piripiri.\n\nO sepultamento está marcado para esta quarta-feira (9), às 8h, no Cemitério Jardim da Saudade. A família agradece as manifestações de carinho e solidariedade neste momento de despedida.",
+    "image": "img/chico-fogoio.jpg",
+    "link": "",
+    "source": "Piripiri Repórter",
+    "date": "2026-12-08T20:13:00"
+  },
+  {
+    "id": "noticia-senac-jovem-aprendiz",
+    "title": "Senac de Piripiri reúne empresários e explica sobre o Programa Jovem Aprendiz",
+    "category": "Educação",
+    "summary": "Será dia 14, segunda-feira! Encontro com empresários aborda legislação, obrigações, critérios de contratação e vantagens do programa.",
+    "body": "O Senac Piripiri realizará, na próxima segunda-feira, 14 de dezembro, às 14h30, um Encontro com Empresários voltado à apresentação e ao esclarecimento de informações sobre o Programa Jovem Aprendiz.\n\nA iniciativa tem como objetivo aproximar a instituição do setor empresarial, promovendo um momento de diálogo sobre a legislação, as obrigações das empresas, os critérios de contratação e as vantagens da participação no programa.\n\nO encontro contará com a participação de Gerardo Andrade, professor, especialista em Direito Trabalhista e servidor público do Tribunal Regional do Trabalho da 22ª Região – Vara do Trabalho de Piripiri, e Ienes Oliveira, gestora pedagógica do Programa Jovem Aprendiz do Senac Piripiri.",
+    "image": "img/senac-jovem-aprendiz.jpg",
+    "link": "",
+    "source": "Piripiri Repórter",
+    "date": "2026-12-10T08:58:00"
+  },
+  {
+    "id": "noticia-francisco-limma",
+    "title": "Livro sobre a trajetória do deputado Francisco Limma vai ser lançado",
+    "category": "Cultura",
+    "summary": "Nesta segunda-feira (14), reunindo relatos sobre a história pessoal, a militância social e a atuação pública do deputado estadual.",
+    "body": "A trajetória de vida e a caminhada política do deputado estadual Francisco Limma (PT), vice-presidente da Assembleia Legislativa do Piauí (Alepi), são o tema do livro \"Vozes Políticas – Francisco Limma\", que será lançado na próxima segunda-feira (14), às 18h, no Salão Nobre Francisca Trindade.\n\nEscrito pelo jornalista e escritor Wellington Soares, o livro inaugura a coleção Vozes Políticas, da Lamparina Editora, que propõe dar espaço a personalidades da vida pública para falar sobre suas histórias, experiências e visões a respeito dos principais temas da atualidade.\n\nA obra percorre diferentes momentos da vida de Francisco Limma, desde a infância em São João do Arraial e a formação em Agronomia até o envolvimento com os movimentos sociais e a entrada na vida pública. Também aborda sua experiência como prefeito do município, a atuação na Alepi e a relação construída ao longo dos anos com organizações populares e comunidades.",
+    "image": "img/francisco-limma.jpg",
+    "link": "",
+    "source": "Piripiri Repórter",
+    "date": "2026-12-11T10:56:00"
+  }
+]
+  </script>
+  <script src="js/script.js"></script>
+</body>
+</html>
